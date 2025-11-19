@@ -1,0 +1,280 @@
+Pregunta 1: ¿Qué característica define mejor a la SSD?
+Opción A: Es no volátil
+Opción B: Es un dispositivo de entrada
+Opción C: Es volátil
+Opción D: Es un dispositivo de salida
+RESPUESTA: A
+
+Pregunta 2: ¿Qué característica define mejor a la Disco duro?
+Opción A: Es un dispositivo de entrada
+Opción B: Es un dispositivo de salida
+Opción C: Es volátil
+Opción D: Es no volátil
+RESPUESTA: D
+
+Pregunta 3: ¿Qué tipo de dispositivo es la EPROM?
+Opción A: Ninguna de las anteriores
+Opción B: Salida
+Opción C: Entrada
+Opción D: Entrada/Salida
+RESPUESTA: C
+
+Pregunta 4: ¿En qué capa del modelo OSI trabaja principalmente la EEPROM?
+Opción A: Aplicación
+Opción B: Transporte
+Opción C: Red
+Opción D: Física
+RESPUESTA: D
+
+Pregunta 5: ¿Qué tipo de dispositivo es la Monitor?
+Opción A: Entrada/Salida
+Opción B: Ninguna de las anteriores
+Opción C: Salida
+Opción D: Entrada
+RESPUESTA: D
+
+Pregunta 6: ¿Cuál es la función principal de la POST?
+Opción A: Controlar la ejecución del hardware
+Opción B: Gestionar procesos internos
+Opción C: Transmitir datos de forma automática
+Opción D: Almacenar datos temporalmente
+RESPUESTA: A
+
+Pregunta 7: ¿En qué capa del modelo OSI trabaja principalmente la SSD?
+Opción A: Red
+Opción B: Transporte
+Opción C: Física
+Opción D: Aplicación
+RESPUESTA: C
+
+Pregunta 8: ¿Cuál es la función principal de la RJ-45?
+Opción A: Gestionar procesos internos
+Opción B: Transmitir datos de forma automática
+Opción C: Controlar la ejecución del hardware
+Opción D: Almacenar datos temporalmente
+RESPUESTA: C
+
+Pregunta 9: ¿Qué protocolo se relaciona más con la EEPROM?
+Opción A: TCP
+Opción B: HTTP
+Opción C: Ninguno
+Opción D: UDP
+RESPUESTA: C
+
+Pregunta 10: ¿Qué protocolo se relaciona más con la Puertos USB?
+Opción A: UDP
+Opción B: Ninguno
+Opción C: HTTP
+Opción D: TCP
+RESPUESTA: B
+
+Pregunta 11: ¿Qué protocolo se relaciona más con la NFC?
+Opción A: HTTP
+Opción B: TCP
+Opción C: UDP
+Opción D: Ninguno
+RESPUESTA: D
+
+Pregunta 12: ¿Qué protocolo se relaciona más con la Cache L3?
+Opción A: UDP
+Opción B: TCP
+Opción C: Ninguno
+Opción D: HTTP
+RESPUESTA: C
+
+Pregunta 13: ¿Qué protocolo se relaciona más con la Switch?
+Opción A: Ninguno
+Opción B: TCP
+Opción C: HTTP
+Opción D: UDP
+RESPUESTA: A
+
+Pregunta 14: ¿Qué protocolo se relaciona más con la DisplayPort?
+Opción A: UDP
+Opción B: HTTP
+Opción C: Ninguno
+Opción D: TCP
+RESPUESTA: C
+
+Pregunta 15: ¿En qué capa del modelo OSI trabaja principalmente la Memoria virtual?
+Opción A: Transporte
+Opción B: Física
+Opción C: Red
+Opción D: Aplicación
+RESPUESTA: B
+
+Pregunta 16: ¿Cuál es la función principal de la Kernel?
+Opción A: Gestionar procesos internos
+Opción B: Controlar la ejecución del hardware
+Opción C: Transmitir datos de forma automática
+Opción D: Almacenar datos temporalmente
+RESPUESTA: B
+
+Pregunta 17: ¿En qué capa del modelo OSI trabaja principalmente la Router?
+Opción A: Transporte
+Opción B: Red
+Opción C: Aplicación
+Opción D: Física
+RESPUESTA: D
+
+Pregunta 18: ¿Cuál es la función principal de la Router?
+Opción A: Controlar la ejecución del hardware
+Opción B: Transmitir datos de forma automática
+Opción C: Gestionar procesos internos
+Opción D: Almacenar datos temporalmente
+RESPUESTA: A
+
+Pregunta 19: ¿Cuál es la función principal de la VGA?
+Opción A: Gestionar procesos internos
+Opción B: Controlar la ejecución del hardware
+Opción C: Transmitir datos de forma automática
+Opción D: Almacenar datos temporalmente
+RESPUESTA: B
+
+Pregunta 20: ¿Qué protocolo se relaciona más con la Cache L2?
+Opción A: UDP
+Opción B: Ninguno
+Opción C: TCP
+Opción D: HTTP
+RESPUESTA: B
+
+Pregunta 21: ¿Qué tipo de dispositivo es la Kernel?
+Opción A: Ninguna de las anteriores
+Opción B: Entrada
+Opción C: Salida
+Opción D: Entrada/Salida
+RESPUESTA: B
+
+Pregunta 22: ¿Cuál es la función principal de la POST?
+Opción A: Controlar la ejecución del hardware
+Opción B: Almacenar datos temporalmente
+Opción C: Transmitir datos de forma automática
+Opción D: Gestionar procesos internos
+RESPUESTA: A
+
+Pregunta 23: ¿Qué protocolo se relaciona más con la Cache L2?
+Opción A: UDP
+Opción B: Ninguno
+Opción C: TCP
+Opción D: HTTP
+RESPUESTA: B
+
+Pregunta 24: ¿Qué característica define mejor a la Switch?
+Opción A: Es volátil
+Opción B: Es un dispositivo de entrada
+Opción C: Es un dispositivo de salida
+Opción D: Es no volátil
+RESPUESTA: D
+
+Pregunta 25: ¿Qué protocolo se relaciona más con la EPROM?
+Opción A: TCP
+Opción B: Ninguno
+Opción C: UDP
+Opción D: HTTP
+RESPUESTA: B
+
+Pregunta 26: ¿Qué protocolo se relaciona más con la BIOS?
+Opción A: UDP
+Opción B: TCP
+Opción C: HTTP
+Opción D: Ninguno
+RESPUESTA: D
+
+Pregunta 27: ¿Qué protocolo se relaciona más con la Bluetooth?
+Opción A: TCP
+Opción B: UDP
+Opción C: HTTP
+Opción D: Ninguno
+RESPUESTA: D
+
+Pregunta 28: ¿Cuál es la función principal de la SSD?
+Opción A: Controlar la ejecución del hardware
+Opción B: Transmitir datos de forma automática
+Opción C: Gestionar procesos internos
+Opción D: Almacenar datos temporalmente
+RESPUESTA: A
+
+Pregunta 29: ¿Qué característica define mejor a la Cache L2?
+Opción A: Es un dispositivo de salida
+Opción B: Es no volátil
+Opción C: Es un dispositivo de entrada
+Opción D: Es volátil
+RESPUESTA: B
+
+Pregunta 30: ¿En qué capa del modelo OSI trabaja principalmente la Cache L2?
+Opción A: Red
+Opción B: Física
+Opción C: Transporte
+Opción D: Aplicación
+RESPUESTA: B
+
+Pregunta 31: ¿Qué característica define mejor a la HDMI?
+Opción A: Es un dispositivo de entrada
+Opción B: Es volátil
+Opción C: Es un dispositivo de salida
+Opción D: Es no volátil
+RESPUESTA: D
+
+Pregunta 32: ¿Cuál es la función principal de la Disco duro?
+Opción A: Gestionar procesos internos
+Opción B: Transmitir datos de forma automática
+Opción C: Almacenar datos temporalmente
+Opción D: Controlar la ejecución del hardware
+RESPUESTA: D
+
+Pregunta 33: ¿Qué protocolo se relaciona más con la Cache L1?
+Opción A: Ninguno
+Opción B: UDP
+Opción C: HTTP
+Opción D: TCP
+RESPUESTA: A
+
+Pregunta 34: ¿Qué característica define mejor a la Sistema operativo?
+Opción A: Es un dispositivo de salida
+Opción B: Es volátil
+Opción C: Es no volátil
+Opción D: Es un dispositivo de entrada
+RESPUESTA: C
+
+Pregunta 35: ¿Cuál es la función principal de la Bluetooth?
+Opción A: Controlar la ejecución del hardware
+Opción B: Transmitir datos de forma automática
+Opción C: Gestionar procesos internos
+Opción D: Almacenar datos temporalmente
+RESPUESTA: A
+
+Pregunta 36: ¿Qué tipo de dispositivo es la Bluetooth?
+Opción A: Entrada/Salida
+Opción B: Salida
+Opción C: Ninguna de las anteriores
+Opción D: Entrada
+RESPUESTA: D
+
+Pregunta 37: ¿Qué protocolo se relaciona más con la Placa base?
+Opción A: HTTP
+Opción B: TCP
+Opción C: UDP
+Opción D: Ninguno
+RESPUESTA: D
+
+Pregunta 38: ¿Cuál es la función principal de la MBR?
+Opción A: Controlar la ejecución del hardware
+Opción B: Gestionar procesos internos
+Opción C: Transmitir datos de forma automática
+Opción D: Almacenar datos temporalmente
+RESPUESTA: A
+
+Pregunta 39: ¿En qué capa del modelo OSI trabaja principalmente la Unidad de Control?
+Opción A: Red
+Opción B: Transporte
+Opción C: Física
+Opción D: Aplicación
+RESPUESTA: C
+
+Pregunta 40: ¿Qué característica define mejor a la Ratón?
+Opción A: Es un dispositivo de entrada
+Opción B: Es un dispositivo de salida
+Opción C: Es no volátil
+Opción D: Es volátil
+RESPUESTA: C
+

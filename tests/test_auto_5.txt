@@ -1,0 +1,280 @@
+Pregunta 1: ¿Cuál es la función principal de la Switch?
+Opción A: Gestionar procesos internos
+Opción B: Almacenar datos temporalmente
+Opción C: Controlar la ejecución del hardware
+Opción D: Transmitir datos de forma automática
+RESPUESTA: C
+
+Pregunta 2: ¿Qué protocolo se relaciona más con la Switch?
+Opción A: UDP
+Opción B: TCP
+Opción C: HTTP
+Opción D: Ninguno
+RESPUESTA: D
+
+Pregunta 3: ¿Cuál es la función principal de la Sistema operativo?
+Opción A: Transmitir datos de forma automática
+Opción B: Controlar la ejecución del hardware
+Opción C: Gestionar procesos internos
+Opción D: Almacenar datos temporalmente
+RESPUESTA: B
+
+Pregunta 4: ¿En qué capa del modelo OSI trabaja principalmente la Escáner?
+Opción A: Aplicación
+Opción B: Transporte
+Opción C: Red
+Opción D: Física
+RESPUESTA: D
+
+Pregunta 5: ¿Qué característica define mejor a la BIOS?
+Opción A: Es volátil
+Opción B: Es no volátil
+Opción C: Es un dispositivo de salida
+Opción D: Es un dispositivo de entrada
+RESPUESTA: B
+
+Pregunta 6: ¿Cuál es la función principal de la ALU?
+Opción A: Gestionar procesos internos
+Opción B: Controlar la ejecución del hardware
+Opción C: Almacenar datos temporalmente
+Opción D: Transmitir datos de forma automática
+RESPUESTA: B
+
+Pregunta 7: ¿Qué característica define mejor a la DisplayPort?
+Opción A: Es no volátil
+Opción B: Es un dispositivo de entrada
+Opción C: Es volátil
+Opción D: Es un dispositivo de salida
+RESPUESTA: A
+
+Pregunta 8: ¿Qué tipo de dispositivo es la Memoria virtual?
+Opción A: Salida
+Opción B: Ninguna de las anteriores
+Opción C: Entrada/Salida
+Opción D: Entrada
+RESPUESTA: D
+
+Pregunta 9: ¿Qué protocolo se relaciona más con la Teclado?
+Opción A: TCP
+Opción B: UDP
+Opción C: Ninguno
+Opción D: HTTP
+RESPUESTA: C
+
+Pregunta 10: ¿Qué protocolo se relaciona más con la Impresora?
+Opción A: Ninguno
+Opción B: UDP
+Opción C: TCP
+Opción D: HTTP
+RESPUESTA: A
+
+Pregunta 11: ¿Qué característica define mejor a la Monitor?
+Opción A: Es un dispositivo de entrada
+Opción B: Es un dispositivo de salida
+Opción C: Es no volátil
+Opción D: Es volátil
+RESPUESTA: C
+
+Pregunta 12: ¿Cuál es la función principal de la Escáner?
+Opción A: Almacenar datos temporalmente
+Opción B: Transmitir datos de forma automática
+Opción C: Controlar la ejecución del hardware
+Opción D: Gestionar procesos internos
+RESPUESTA: C
+
+Pregunta 13: ¿Qué tipo de dispositivo es la Monitor?
+Opción A: Ninguna de las anteriores
+Opción B: Entrada/Salida
+Opción C: Entrada
+Opción D: Salida
+RESPUESTA: C
+
+Pregunta 14: ¿En qué capa del modelo OSI trabaja principalmente la POST?
+Opción A: Red
+Opción B: Transporte
+Opción C: Física
+Opción D: Aplicación
+RESPUESTA: C
+
+Pregunta 15: ¿Qué protocolo se relaciona más con la MBR?
+Opción A: HTTP
+Opción B: Ninguno
+Opción C: UDP
+Opción D: TCP
+RESPUESTA: B
+
+Pregunta 16: ¿Qué tipo de dispositivo es la HDMI?
+Opción A: Salida
+Opción B: Entrada/Salida
+Opción C: Entrada
+Opción D: Ninguna de las anteriores
+RESPUESTA: C
+
+Pregunta 17: ¿Qué protocolo se relaciona más con la Unidad de Control?
+Opción A: HTTP
+Opción B: UDP
+Opción C: Ninguno
+Opción D: TCP
+RESPUESTA: C
+
+Pregunta 18: ¿Qué tipo de dispositivo es la VGA?
+Opción A: Entrada
+Opción B: Ninguna de las anteriores
+Opción C: Salida
+Opción D: Entrada/Salida
+RESPUESTA: A
+
+Pregunta 19: ¿Qué tipo de dispositivo es la Puertos USB?
+Opción A: Entrada
+Opción B: Ninguna de las anteriores
+Opción C: Entrada/Salida
+Opción D: Salida
+RESPUESTA: A
+
+Pregunta 20: ¿Qué tipo de dispositivo es la MBR?
+Opción A: Salida
+Opción B: Entrada/Salida
+Opción C: Entrada
+Opción D: Ninguna de las anteriores
+RESPUESTA: C
+
+Pregunta 21: ¿Qué protocolo se relaciona más con la ALU?
+Opción A: UDP
+Opción B: TCP
+Opción C: HTTP
+Opción D: Ninguno
+RESPUESTA: D
+
+Pregunta 22: ¿Cuál es la función principal de la Wi-Fi?
+Opción A: Almacenar datos temporalmente
+Opción B: Transmitir datos de forma automática
+Opción C: Gestionar procesos internos
+Opción D: Controlar la ejecución del hardware
+RESPUESTA: D
+
+Pregunta 23: ¿Qué tipo de dispositivo es la GPT?
+Opción A: Salida
+Opción B: Entrada/Salida
+Opción C: Entrada
+Opción D: Ninguna de las anteriores
+RESPUESTA: C
+
+Pregunta 24: ¿Cuál es la función principal de la VGA?
+Opción A: Almacenar datos temporalmente
+Opción B: Transmitir datos de forma automática
+Opción C: Controlar la ejecución del hardware
+Opción D: Gestionar procesos internos
+RESPUESTA: C
+
+Pregunta 25: ¿Cuál es la función principal de la Puertos USB?
+Opción A: Controlar la ejecución del hardware
+Opción B: Gestionar procesos internos
+Opción C: Transmitir datos de forma automática
+Opción D: Almacenar datos temporalmente
+RESPUESTA: A
+
+Pregunta 26: ¿Qué tipo de dispositivo es la BIOS?
+Opción A: Entrada
+Opción B: Salida
+Opción C: Ninguna de las anteriores
+Opción D: Entrada/Salida
+RESPUESTA: A
+
+Pregunta 27: ¿En qué capa del modelo OSI trabaja principalmente la DisplayPort?
+Opción A: Aplicación
+Opción B: Física
+Opción C: Red
+Opción D: Transporte
+RESPUESTA: B
+
+Pregunta 28: ¿Qué protocolo se relaciona más con la Cache L1?
+Opción A: Ninguno
+Opción B: HTTP
+Opción C: UDP
+Opción D: TCP
+RESPUESTA: A
+
+Pregunta 29: ¿Qué característica define mejor a la DisplayPort?
+Opción A: Es volátil
+Opción B: Es un dispositivo de salida
+Opción C: Es un dispositivo de entrada
+Opción D: Es no volátil
+RESPUESTA: D
+
+Pregunta 30: ¿Qué característica define mejor a la Wi-Fi?
+Opción A: Es un dispositivo de salida
+Opción B: Es no volátil
+Opción C: Es volátil
+Opción D: Es un dispositivo de entrada
+RESPUESTA: B
+
+Pregunta 31: ¿Qué tipo de dispositivo es la Puertos USB?
+Opción A: Ninguna de las anteriores
+Opción B: Entrada
+Opción C: Entrada/Salida
+Opción D: Salida
+RESPUESTA: B
+
+Pregunta 32: ¿Qué tipo de dispositivo es la RJ-45?
+Opción A: Ninguna de las anteriores
+Opción B: Salida
+Opción C: Entrada
+Opción D: Entrada/Salida
+RESPUESTA: C
+
+Pregunta 33: ¿En qué capa del modelo OSI trabaja principalmente la Cache L2?
+Opción A: Red
+Opción B: Física
+Opción C: Aplicación
+Opción D: Transporte
+RESPUESTA: B
+
+Pregunta 34: ¿Qué característica define mejor a la NFC?
+Opción A: Es volátil
+Opción B: Es no volátil
+Opción C: Es un dispositivo de salida
+Opción D: Es un dispositivo de entrada
+RESPUESTA: B
+
+Pregunta 35: ¿Cuál es la función principal de la Teclado?
+Opción A: Transmitir datos de forma automática
+Opción B: Gestionar procesos internos
+Opción C: Almacenar datos temporalmente
+Opción D: Controlar la ejecución del hardware
+RESPUESTA: D
+
+Pregunta 36: ¿Qué característica define mejor a la Cache L1?
+Opción A: Es volátil
+Opción B: Es no volátil
+Opción C: Es un dispositivo de salida
+Opción D: Es un dispositivo de entrada
+RESPUESTA: B
+
+Pregunta 37: ¿En qué capa del modelo OSI trabaja principalmente la HDMI?
+Opción A: Aplicación
+Opción B: Transporte
+Opción C: Física
+Opción D: Red
+RESPUESTA: C
+
+Pregunta 38: ¿En qué capa del modelo OSI trabaja principalmente la Hub?
+Opción A: Física
+Opción B: Red
+Opción C: Transporte
+Opción D: Aplicación
+RESPUESTA: A
+
+Pregunta 39: ¿Qué tipo de dispositivo es la RAM?
+Opción A: Ninguna de las anteriores
+Opción B: Entrada
+Opción C: Salida
+Opción D: Entrada/Salida
+RESPUESTA: B
+
+Pregunta 40: ¿Qué característica define mejor a la Disco duro?
+Opción A: Es no volátil
+Opción B: Es un dispositivo de salida
+Opción C: Es un dispositivo de entrada
+Opción D: Es volátil
+RESPUESTA: A
+

@@ -1,0 +1,280 @@
+Pregunta 1: ¿Qué protocolo se relaciona más con la ALU?
+Opción A: TCP
+Opción B: UDP
+Opción C: HTTP
+Opción D: Ninguno
+RESPUESTA: D
+
+Pregunta 2: ¿Cuál es la función principal de la Memoria virtual?
+Opción A: Controlar la ejecución del hardware
+Opción B: Gestionar procesos internos
+Opción C: Almacenar datos temporalmente
+Opción D: Transmitir datos de forma automática
+RESPUESTA: A
+
+Pregunta 3: ¿Cuál es la función principal de la Impresora?
+Opción A: Gestionar procesos internos
+Opción B: Transmitir datos de forma automática
+Opción C: Controlar la ejecución del hardware
+Opción D: Almacenar datos temporalmente
+RESPUESTA: C
+
+Pregunta 4: ¿Cuál es la función principal de la Unidad de Control?
+Opción A: Controlar la ejecución del hardware
+Opción B: Transmitir datos de forma automática
+Opción C: Almacenar datos temporalmente
+Opción D: Gestionar procesos internos
+RESPUESTA: A
+
+Pregunta 5: ¿Qué tipo de dispositivo es la RAM?
+Opción A: Ninguna de las anteriores
+Opción B: Entrada/Salida
+Opción C: Salida
+Opción D: Entrada
+RESPUESTA: D
+
+Pregunta 6: ¿Qué característica define mejor a la Cache L1?
+Opción A: Es no volátil
+Opción B: Es un dispositivo de entrada
+Opción C: Es un dispositivo de salida
+Opción D: Es volátil
+RESPUESTA: A
+
+Pregunta 7: ¿Qué característica define mejor a la Memoria virtual?
+Opción A: Es volátil
+Opción B: Es un dispositivo de entrada
+Opción C: Es un dispositivo de salida
+Opción D: Es no volátil
+RESPUESTA: D
+
+Pregunta 8: ¿Cuál es la función principal de la Impresora?
+Opción A: Almacenar datos temporalmente
+Opción B: Transmitir datos de forma automática
+Opción C: Gestionar procesos internos
+Opción D: Controlar la ejecución del hardware
+RESPUESTA: D
+
+Pregunta 9: ¿En qué capa del modelo OSI trabaja principalmente la Wi-Fi?
+Opción A: Red
+Opción B: Aplicación
+Opción C: Transporte
+Opción D: Física
+RESPUESTA: D
+
+Pregunta 10: ¿Cuál es la función principal de la Sistema operativo?
+Opción A: Controlar la ejecución del hardware
+Opción B: Almacenar datos temporalmente
+Opción C: Gestionar procesos internos
+Opción D: Transmitir datos de forma automática
+RESPUESTA: A
+
+Pregunta 11: ¿Qué protocolo se relaciona más con la Switch?
+Opción A: HTTP
+Opción B: Ninguno
+Opción C: TCP
+Opción D: UDP
+RESPUESTA: B
+
+Pregunta 12: ¿Qué tipo de dispositivo es la EPROM?
+Opción A: Ninguna de las anteriores
+Opción B: Salida
+Opción C: Entrada
+Opción D: Entrada/Salida
+RESPUESTA: C
+
+Pregunta 13: ¿Qué tipo de dispositivo es la Ratón?
+Opción A: Entrada
+Opción B: Salida
+Opción C: Ninguna de las anteriores
+Opción D: Entrada/Salida
+RESPUESTA: A
+
+Pregunta 14: ¿Cuál es la función principal de la Wi-Fi?
+Opción A: Gestionar procesos internos
+Opción B: Controlar la ejecución del hardware
+Opción C: Almacenar datos temporalmente
+Opción D: Transmitir datos de forma automática
+RESPUESTA: B
+
+Pregunta 15: ¿Qué característica define mejor a la Cache L2?
+Opción A: Es no volátil
+Opción B: Es un dispositivo de entrada
+Opción C: Es un dispositivo de salida
+Opción D: Es volátil
+RESPUESTA: A
+
+Pregunta 16: ¿En qué capa del modelo OSI trabaja principalmente la VGA?
+Opción A: Red
+Opción B: Transporte
+Opción C: Física
+Opción D: Aplicación
+RESPUESTA: C
+
+Pregunta 17: ¿Cuál es la función principal de la EPROM?
+Opción A: Gestionar procesos internos
+Opción B: Controlar la ejecución del hardware
+Opción C: Almacenar datos temporalmente
+Opción D: Transmitir datos de forma automática
+RESPUESTA: B
+
+Pregunta 18: ¿Cuál es la función principal de la Bluetooth?
+Opción A: Almacenar datos temporalmente
+Opción B: Transmitir datos de forma automática
+Opción C: Controlar la ejecución del hardware
+Opción D: Gestionar procesos internos
+RESPUESTA: C
+
+Pregunta 19: ¿Qué tipo de dispositivo es la GPT?
+Opción A: Ninguna de las anteriores
+Opción B: Entrada/Salida
+Opción C: Salida
+Opción D: Entrada
+RESPUESTA: D
+
+Pregunta 20: ¿Qué protocolo se relaciona más con la RAM?
+Opción A: Ninguno
+Opción B: HTTP
+Opción C: TCP
+Opción D: UDP
+RESPUESTA: A
+
+Pregunta 21: ¿Cuál es la función principal de la CPU?
+Opción A: Transmitir datos de forma automática
+Opción B: Almacenar datos temporalmente
+Opción C: Controlar la ejecución del hardware
+Opción D: Gestionar procesos internos
+RESPUESTA: C
+
+Pregunta 22: ¿En qué capa del modelo OSI trabaja principalmente la Ratón?
+Opción A: Red
+Opción B: Transporte
+Opción C: Aplicación
+Opción D: Física
+RESPUESTA: D
+
+Pregunta 23: ¿Cuál es la función principal de la Unidad de Control?
+Opción A: Controlar la ejecución del hardware
+Opción B: Gestionar procesos internos
+Opción C: Transmitir datos de forma automática
+Opción D: Almacenar datos temporalmente
+RESPUESTA: A
+
+Pregunta 24: ¿Cuál es la función principal de la Impresora?
+Opción A: Transmitir datos de forma automática
+Opción B: Controlar la ejecución del hardware
+Opción C: Almacenar datos temporalmente
+Opción D: Gestionar procesos internos
+RESPUESTA: B
+
+Pregunta 25: ¿Qué protocolo se relaciona más con la Switch?
+Opción A: TCP
+Opción B: Ninguno
+Opción C: HTTP
+Opción D: UDP
+RESPUESTA: B
+
+Pregunta 26: ¿Qué característica define mejor a la EEPROM?
+Opción A: Es un dispositivo de salida
+Opción B: Es no volátil
+Opción C: Es un dispositivo de entrada
+Opción D: Es volátil
+RESPUESTA: B
+
+Pregunta 27: ¿Qué característica define mejor a la Memoria virtual?
+Opción A: Es un dispositivo de entrada
+Opción B: Es un dispositivo de salida
+Opción C: Es no volátil
+Opción D: Es volátil
+RESPUESTA: C
+
+Pregunta 28: ¿Qué protocolo se relaciona más con la GPT?
+Opción A: Ninguno
+Opción B: TCP
+Opción C: UDP
+Opción D: HTTP
+RESPUESTA: A
+
+Pregunta 29: ¿Qué protocolo se relaciona más con la NFC?
+Opción A: HTTP
+Opción B: UDP
+Opción C: TCP
+Opción D: Ninguno
+RESPUESTA: D
+
+Pregunta 30: ¿Qué característica define mejor a la Hub?
+Opción A: Es no volátil
+Opción B: Es un dispositivo de entrada
+Opción C: Es volátil
+Opción D: Es un dispositivo de salida
+RESPUESTA: A
+
+Pregunta 31: ¿Qué tipo de dispositivo es la Impresora?
+Opción A: Entrada
+Opción B: Salida
+Opción C: Ninguna de las anteriores
+Opción D: Entrada/Salida
+RESPUESTA: A
+
+Pregunta 32: ¿Cuál es la función principal de la GPT?
+Opción A: Transmitir datos de forma automática
+Opción B: Gestionar procesos internos
+Opción C: Almacenar datos temporalmente
+Opción D: Controlar la ejecución del hardware
+RESPUESTA: D
+
+Pregunta 33: ¿En qué capa del modelo OSI trabaja principalmente la Kernel?
+Opción A: Física
+Opción B: Red
+Opción C: Aplicación
+Opción D: Transporte
+RESPUESTA: A
+
+Pregunta 34: ¿En qué capa del modelo OSI trabaja principalmente la Memoria virtual?
+Opción A: Transporte
+Opción B: Red
+Opción C: Aplicación
+Opción D: Física
+RESPUESTA: D
+
+Pregunta 35: ¿Cuál es la función principal de la Router?
+Opción A: Controlar la ejecución del hardware
+Opción B: Transmitir datos de forma automática
+Opción C: Gestionar procesos internos
+Opción D: Almacenar datos temporalmente
+RESPUESTA: A
+
+Pregunta 36: ¿Qué tipo de dispositivo es la Placa base?
+Opción A: Salida
+Opción B: Ninguna de las anteriores
+Opción C: Entrada/Salida
+Opción D: Entrada
+RESPUESTA: D
+
+Pregunta 37: ¿En qué capa del modelo OSI trabaja principalmente la Switch?
+Opción A: Física
+Opción B: Red
+Opción C: Aplicación
+Opción D: Transporte
+RESPUESTA: A
+
+Pregunta 38: ¿Cuál es la función principal de la Cache L2?
+Opción A: Gestionar procesos internos
+Opción B: Transmitir datos de forma automática
+Opción C: Almacenar datos temporalmente
+Opción D: Controlar la ejecución del hardware
+RESPUESTA: D
+
+Pregunta 39: ¿Qué característica define mejor a la Cache L2?
+Opción A: Es no volátil
+Opción B: Es volátil
+Opción C: Es un dispositivo de salida
+Opción D: Es un dispositivo de entrada
+RESPUESTA: A
+
+Pregunta 40: ¿Qué protocolo se relaciona más con la VGA?
+Opción A: UDP
+Opción B: HTTP
+Opción C: TCP
+Opción D: Ninguno
+RESPUESTA: D
+

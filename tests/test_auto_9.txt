@@ -1,0 +1,280 @@
+Pregunta 1: ¿Cuál es la función principal de la RAM?
+Opción A: Transmitir datos de forma automática
+Opción B: Controlar la ejecución del hardware
+Opción C: Gestionar procesos internos
+Opción D: Almacenar datos temporalmente
+RESPUESTA: B
+
+Pregunta 2: ¿Qué característica define mejor a la Monitor?
+Opción A: Es no volátil
+Opción B: Es un dispositivo de salida
+Opción C: Es volátil
+Opción D: Es un dispositivo de entrada
+RESPUESTA: A
+
+Pregunta 3: ¿Qué característica define mejor a la Placa base?
+Opción A: Es un dispositivo de salida
+Opción B: Es volátil
+Opción C: Es un dispositivo de entrada
+Opción D: Es no volátil
+RESPUESTA: D
+
+Pregunta 4: ¿Qué protocolo se relaciona más con la EPROM?
+Opción A: UDP
+Opción B: Ninguno
+Opción C: TCP
+Opción D: HTTP
+RESPUESTA: B
+
+Pregunta 5: ¿Cuál es la función principal de la Impresora?
+Opción A: Gestionar procesos internos
+Opción B: Transmitir datos de forma automática
+Opción C: Controlar la ejecución del hardware
+Opción D: Almacenar datos temporalmente
+RESPUESTA: C
+
+Pregunta 6: ¿Cuál es la función principal de la ALU?
+Opción A: Controlar la ejecución del hardware
+Opción B: Almacenar datos temporalmente
+Opción C: Gestionar procesos internos
+Opción D: Transmitir datos de forma automática
+RESPUESTA: A
+
+Pregunta 7: ¿Qué característica define mejor a la Fuente de alimentación?
+Opción A: Es un dispositivo de salida
+Opción B: Es un dispositivo de entrada
+Opción C: Es no volátil
+Opción D: Es volátil
+RESPUESTA: C
+
+Pregunta 8: ¿Cuál es la función principal de la VGA?
+Opción A: Gestionar procesos internos
+Opción B: Almacenar datos temporalmente
+Opción C: Transmitir datos de forma automática
+Opción D: Controlar la ejecución del hardware
+RESPUESTA: D
+
+Pregunta 9: ¿Qué protocolo se relaciona más con la DisplayPort?
+Opción A: UDP
+Opción B: HTTP
+Opción C: Ninguno
+Opción D: TCP
+RESPUESTA: C
+
+Pregunta 10: ¿Qué tipo de dispositivo es la POST?
+Opción A: Entrada
+Opción B: Salida
+Opción C: Ninguna de las anteriores
+Opción D: Entrada/Salida
+RESPUESTA: A
+
+Pregunta 11: ¿En qué capa del modelo OSI trabaja principalmente la EPROM?
+Opción A: Transporte
+Opción B: Física
+Opción C: Aplicación
+Opción D: Red
+RESPUESTA: B
+
+Pregunta 12: ¿En qué capa del modelo OSI trabaja principalmente la ALU?
+Opción A: Transporte
+Opción B: Red
+Opción C: Física
+Opción D: Aplicación
+RESPUESTA: C
+
+Pregunta 13: ¿Qué característica define mejor a la Sistema operativo?
+Opción A: Es no volátil
+Opción B: Es un dispositivo de entrada
+Opción C: Es volátil
+Opción D: Es un dispositivo de salida
+RESPUESTA: A
+
+Pregunta 14: ¿Qué característica define mejor a la ROM?
+Opción A: Es un dispositivo de salida
+Opción B: Es un dispositivo de entrada
+Opción C: Es volátil
+Opción D: Es no volátil
+RESPUESTA: D
+
+Pregunta 15: ¿Cuál es la función principal de la Firmware?
+Opción A: Transmitir datos de forma automática
+Opción B: Controlar la ejecución del hardware
+Opción C: Almacenar datos temporalmente
+Opción D: Gestionar procesos internos
+RESPUESTA: B
+
+Pregunta 16: ¿En qué capa del modelo OSI trabaja principalmente la VGA?
+Opción A: Física
+Opción B: Red
+Opción C: Aplicación
+Opción D: Transporte
+RESPUESTA: A
+
+Pregunta 17: ¿Cuál es la función principal de la Cache L2?
+Opción A: Transmitir datos de forma automática
+Opción B: Controlar la ejecución del hardware
+Opción C: Gestionar procesos internos
+Opción D: Almacenar datos temporalmente
+RESPUESTA: B
+
+Pregunta 18: ¿En qué capa del modelo OSI trabaja principalmente la Unidad de Control?
+Opción A: Transporte
+Opción B: Aplicación
+Opción C: Red
+Opción D: Física
+RESPUESTA: D
+
+Pregunta 19: ¿En qué capa del modelo OSI trabaja principalmente la Cache L2?
+Opción A: Red
+Opción B: Física
+Opción C: Transporte
+Opción D: Aplicación
+RESPUESTA: B
+
+Pregunta 20: ¿Qué tipo de dispositivo es la VGA?
+Opción A: Ninguna de las anteriores
+Opción B: Entrada/Salida
+Opción C: Entrada
+Opción D: Salida
+RESPUESTA: C
+
+Pregunta 21: ¿Cuál es la función principal de la EPROM?
+Opción A: Controlar la ejecución del hardware
+Opción B: Transmitir datos de forma automática
+Opción C: Almacenar datos temporalmente
+Opción D: Gestionar procesos internos
+RESPUESTA: A
+
+Pregunta 22: ¿En qué capa del modelo OSI trabaja principalmente la Cache L2?
+Opción A: Aplicación
+Opción B: Transporte
+Opción C: Física
+Opción D: Red
+RESPUESTA: C
+
+Pregunta 23: ¿Cuál es la función principal de la Hub?
+Opción A: Almacenar datos temporalmente
+Opción B: Controlar la ejecución del hardware
+Opción C: Transmitir datos de forma automática
+Opción D: Gestionar procesos internos
+RESPUESTA: B
+
+Pregunta 24: ¿Qué tipo de dispositivo es la RJ-45?
+Opción A: Ninguna de las anteriores
+Opción B: Salida
+Opción C: Entrada/Salida
+Opción D: Entrada
+RESPUESTA: D
+
+Pregunta 25: ¿Qué protocolo se relaciona más con la Bluetooth?
+Opción A: HTTP
+Opción B: TCP
+Opción C: UDP
+Opción D: Ninguno
+RESPUESTA: D
+
+Pregunta 26: ¿Qué característica define mejor a la DisplayPort?
+Opción A: Es no volátil
+Opción B: Es volátil
+Opción C: Es un dispositivo de entrada
+Opción D: Es un dispositivo de salida
+RESPUESTA: A
+
+Pregunta 27: ¿Qué protocolo se relaciona más con la Memoria virtual?
+Opción A: HTTP
+Opción B: Ninguno
+Opción C: TCP
+Opción D: UDP
+RESPUESTA: B
+
+Pregunta 28: ¿En qué capa del modelo OSI trabaja principalmente la Router?
+Opción A: Red
+Opción B: Aplicación
+Opción C: Transporte
+Opción D: Física
+RESPUESTA: D
+
+Pregunta 29: ¿Cuál es la función principal de la EPROM?
+Opción A: Gestionar procesos internos
+Opción B: Transmitir datos de forma automática
+Opción C: Controlar la ejecución del hardware
+Opción D: Almacenar datos temporalmente
+RESPUESTA: C
+
+Pregunta 30: ¿Cuál es la función principal de la Router?
+Opción A: Transmitir datos de forma automática
+Opción B: Almacenar datos temporalmente
+Opción C: Controlar la ejecución del hardware
+Opción D: Gestionar procesos internos
+RESPUESTA: C
+
+Pregunta 31: ¿En qué capa del modelo OSI trabaja principalmente la Cache L1?
+Opción A: Física
+Opción B: Aplicación
+Opción C: Transporte
+Opción D: Red
+RESPUESTA: A
+
+Pregunta 32: ¿Qué característica define mejor a la MBR?
+Opción A: Es un dispositivo de entrada
+Opción B: Es no volátil
+Opción C: Es volátil
+Opción D: Es un dispositivo de salida
+RESPUESTA: B
+
+Pregunta 33: ¿Qué protocolo se relaciona más con la ROM?
+Opción A: HTTP
+Opción B: UDP
+Opción C: TCP
+Opción D: Ninguno
+RESPUESTA: D
+
+Pregunta 34: ¿Qué protocolo se relaciona más con la Cache L2?
+Opción A: UDP
+Opción B: TCP
+Opción C: Ninguno
+Opción D: HTTP
+RESPUESTA: C
+
+Pregunta 35: ¿En qué capa del modelo OSI trabaja principalmente la POST?
+Opción A: Red
+Opción B: Transporte
+Opción C: Física
+Opción D: Aplicación
+RESPUESTA: C
+
+Pregunta 36: ¿Qué característica define mejor a la Hub?
+Opción A: Es no volátil
+Opción B: Es un dispositivo de entrada
+Opción C: Es un dispositivo de salida
+Opción D: Es volátil
+RESPUESTA: A
+
+Pregunta 37: ¿Qué característica define mejor a la Teclado?
+Opción A: Es un dispositivo de salida
+Opción B: Es un dispositivo de entrada
+Opción C: Es no volátil
+Opción D: Es volátil
+RESPUESTA: C
+
+Pregunta 38: ¿Qué característica define mejor a la BIOS?
+Opción A: Es no volátil
+Opción B: Es volátil
+Opción C: Es un dispositivo de salida
+Opción D: Es un dispositivo de entrada
+RESPUESTA: A
+
+Pregunta 39: ¿En qué capa del modelo OSI trabaja principalmente la Firmware?
+Opción A: Transporte
+Opción B: Red
+Opción C: Aplicación
+Opción D: Física
+RESPUESTA: D
+
+Pregunta 40: ¿Qué característica define mejor a la Ethernet?
+Opción A: Es no volátil
+Opción B: Es un dispositivo de entrada
+Opción C: Es un dispositivo de salida
+Opción D: Es volátil
+RESPUESTA: A
+

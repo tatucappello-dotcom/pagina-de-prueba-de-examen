@@ -1,0 +1,280 @@
+Pregunta 1: ¿Qué tipo de dispositivo es la BIOS?
+Opción A: Entrada/Salida
+Opción B: Entrada
+Opción C: Ninguna de las anteriores
+Opción D: Salida
+RESPUESTA: B
+
+Pregunta 2: ¿Qué característica define mejor a la Puertos USB?
+Opción A: Es no volátil
+Opción B: Es un dispositivo de salida
+Opción C: Es volátil
+Opción D: Es un dispositivo de entrada
+RESPUESTA: A
+
+Pregunta 3: ¿Qué protocolo se relaciona más con la Unidad de Control?
+Opción A: UDP
+Opción B: Ninguno
+Opción C: HTTP
+Opción D: TCP
+RESPUESTA: B
+
+Pregunta 4: ¿En qué capa del modelo OSI trabaja principalmente la SSD?
+Opción A: Física
+Opción B: Transporte
+Opción C: Red
+Opción D: Aplicación
+RESPUESTA: A
+
+Pregunta 5: ¿Qué tipo de dispositivo es la Fuente de alimentación?
+Opción A: Entrada/Salida
+Opción B: Entrada
+Opción C: Ninguna de las anteriores
+Opción D: Salida
+RESPUESTA: B
+
+Pregunta 6: ¿En qué capa del modelo OSI trabaja principalmente la VGA?
+Opción A: Transporte
+Opción B: Física
+Opción C: Red
+Opción D: Aplicación
+RESPUESTA: B
+
+Pregunta 7: ¿En qué capa del modelo OSI trabaja principalmente la RJ-45?
+Opción A: Transporte
+Opción B: Física
+Opción C: Red
+Opción D: Aplicación
+RESPUESTA: B
+
+Pregunta 8: ¿Qué característica define mejor a la Teclado?
+Opción A: Es un dispositivo de salida
+Opción B: Es un dispositivo de entrada
+Opción C: Es no volátil
+Opción D: Es volátil
+RESPUESTA: C
+
+Pregunta 9: ¿Qué protocolo se relaciona más con la EEPROM?
+Opción A: HTTP
+Opción B: Ninguno
+Opción C: UDP
+Opción D: TCP
+RESPUESTA: B
+
+Pregunta 10: ¿Cuál es la función principal de la VGA?
+Opción A: Controlar la ejecución del hardware
+Opción B: Almacenar datos temporalmente
+Opción C: Gestionar procesos internos
+Opción D: Transmitir datos de forma automática
+RESPUESTA: A
+
+Pregunta 11: ¿Qué característica define mejor a la Sistema operativo?
+Opción A: Es volátil
+Opción B: Es no volátil
+Opción C: Es un dispositivo de entrada
+Opción D: Es un dispositivo de salida
+RESPUESTA: B
+
+Pregunta 12: ¿Qué característica define mejor a la Bluetooth?
+Opción A: Es no volátil
+Opción B: Es un dispositivo de salida
+Opción C: Es un dispositivo de entrada
+Opción D: Es volátil
+RESPUESTA: A
+
+Pregunta 13: ¿En qué capa del modelo OSI trabaja principalmente la MBR?
+Opción A: Red
+Opción B: Aplicación
+Opción C: Física
+Opción D: Transporte
+RESPUESTA: C
+
+Pregunta 14: ¿Qué tipo de dispositivo es la NFC?
+Opción A: Entrada
+Opción B: Ninguna de las anteriores
+Opción C: Entrada/Salida
+Opción D: Salida
+RESPUESTA: A
+
+Pregunta 15: ¿Qué protocolo se relaciona más con la HDMI?
+Opción A: HTTP
+Opción B: UDP
+Opción C: Ninguno
+Opción D: TCP
+RESPUESTA: C
+
+Pregunta 16: ¿Qué característica define mejor a la EEPROM?
+Opción A: Es no volátil
+Opción B: Es un dispositivo de salida
+Opción C: Es un dispositivo de entrada
+Opción D: Es volátil
+RESPUESTA: A
+
+Pregunta 17: ¿Cuál es la función principal de la Cache L1?
+Opción A: Almacenar datos temporalmente
+Opción B: Transmitir datos de forma automática
+Opción C: Controlar la ejecución del hardware
+Opción D: Gestionar procesos internos
+RESPUESTA: C
+
+Pregunta 18: ¿Qué tipo de dispositivo es la Placa base?
+Opción A: Salida
+Opción B: Entrada
+Opción C: Entrada/Salida
+Opción D: Ninguna de las anteriores
+RESPUESTA: B
+
+Pregunta 19: ¿En qué capa del modelo OSI trabaja principalmente la ALU?
+Opción A: Física
+Opción B: Red
+Opción C: Transporte
+Opción D: Aplicación
+RESPUESTA: A
+
+Pregunta 20: ¿En qué capa del modelo OSI trabaja principalmente la Firmware?
+Opción A: Aplicación
+Opción B: Red
+Opción C: Transporte
+Opción D: Física
+RESPUESTA: D
+
+Pregunta 21: ¿Cuál es la función principal de la Ratón?
+Opción A: Almacenar datos temporalmente
+Opción B: Controlar la ejecución del hardware
+Opción C: Gestionar procesos internos
+Opción D: Transmitir datos de forma automática
+RESPUESTA: B
+
+Pregunta 22: ¿Cuál es la función principal de la EPROM?
+Opción A: Controlar la ejecución del hardware
+Opción B: Almacenar datos temporalmente
+Opción C: Gestionar procesos internos
+Opción D: Transmitir datos de forma automática
+RESPUESTA: A
+
+Pregunta 23: ¿Qué característica define mejor a la GPT?
+Opción A: Es volátil
+Opción B: Es un dispositivo de entrada
+Opción C: Es no volátil
+Opción D: Es un dispositivo de salida
+RESPUESTA: C
+
+Pregunta 24: ¿Qué tipo de dispositivo es la ALU?
+Opción A: Entrada/Salida
+Opción B: Entrada
+Opción C: Salida
+Opción D: Ninguna de las anteriores
+RESPUESTA: B
+
+Pregunta 25: ¿Cuál es la función principal de la Placa base?
+Opción A: Controlar la ejecución del hardware
+Opción B: Gestionar procesos internos
+Opción C: Almacenar datos temporalmente
+Opción D: Transmitir datos de forma automática
+RESPUESTA: A
+
+Pregunta 26: ¿En qué capa del modelo OSI trabaja principalmente la Bluetooth?
+Opción A: Transporte
+Opción B: Aplicación
+Opción C: Física
+Opción D: Red
+RESPUESTA: C
+
+Pregunta 27: ¿Cuál es la función principal de la GPT?
+Opción A: Gestionar procesos internos
+Opción B: Controlar la ejecución del hardware
+Opción C: Almacenar datos temporalmente
+Opción D: Transmitir datos de forma automática
+RESPUESTA: B
+
+Pregunta 28: ¿Qué característica define mejor a la Wi-Fi?
+Opción A: Es un dispositivo de salida
+Opción B: Es volátil
+Opción C: Es un dispositivo de entrada
+Opción D: Es no volátil
+RESPUESTA: D
+
+Pregunta 29: ¿Qué tipo de dispositivo es la Unidad de Control?
+Opción A: Salida
+Opción B: Ninguna de las anteriores
+Opción C: Entrada
+Opción D: Entrada/Salida
+RESPUESTA: C
+
+Pregunta 30: ¿Qué característica define mejor a la Bluetooth?
+Opción A: Es no volátil
+Opción B: Es volátil
+Opción C: Es un dispositivo de entrada
+Opción D: Es un dispositivo de salida
+RESPUESTA: A
+
+Pregunta 31: ¿Qué protocolo se relaciona más con la ALU?
+Opción A: Ninguno
+Opción B: TCP
+Opción C: HTTP
+Opción D: UDP
+RESPUESTA: A
+
+Pregunta 32: ¿Qué característica define mejor a la Escáner?
+Opción A: Es un dispositivo de salida
+Opción B: Es no volátil
+Opción C: Es un dispositivo de entrada
+Opción D: Es volátil
+RESPUESTA: B
+
+Pregunta 33: ¿Qué característica define mejor a la ROM?
+Opción A: Es un dispositivo de salida
+Opción B: Es un dispositivo de entrada
+Opción C: Es no volátil
+Opción D: Es volátil
+RESPUESTA: C
+
+Pregunta 34: ¿En qué capa del modelo OSI trabaja principalmente la NFC?
+Opción A: Aplicación
+Opción B: Física
+Opción C: Transporte
+Opción D: Red
+RESPUESTA: B
+
+Pregunta 35: ¿Qué protocolo se relaciona más con la SSD?
+Opción A: HTTP
+Opción B: TCP
+Opción C: UDP
+Opción D: Ninguno
+RESPUESTA: D
+
+Pregunta 36: ¿Qué protocolo se relaciona más con la Bluetooth?
+Opción A: TCP
+Opción B: UDP
+Opción C: Ninguno
+Opción D: HTTP
+RESPUESTA: C
+
+Pregunta 37: ¿Cuál es la función principal de la Ratón?
+Opción A: Almacenar datos temporalmente
+Opción B: Gestionar procesos internos
+Opción C: Transmitir datos de forma automática
+Opción D: Controlar la ejecución del hardware
+RESPUESTA: D
+
+Pregunta 38: ¿Qué característica define mejor a la EPROM?
+Opción A: Es volátil
+Opción B: Es un dispositivo de salida
+Opción C: Es no volátil
+Opción D: Es un dispositivo de entrada
+RESPUESTA: C
+
+Pregunta 39: ¿Qué protocolo se relaciona más con la Teclado?
+Opción A: HTTP
+Opción B: UDP
+Opción C: TCP
+Opción D: Ninguno
+RESPUESTA: D
+
+Pregunta 40: ¿Qué protocolo se relaciona más con la BIOS?
+Opción A: HTTP
+Opción B: TCP
+Opción C: Ninguno
+Opción D: UDP
+RESPUESTA: C
+
