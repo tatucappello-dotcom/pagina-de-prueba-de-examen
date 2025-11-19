@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Generador de Pruebas Tipo Test</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f4f4f4;
+    }
+    header {
+      background: #283593;
+      color: white;
+      padding: 1rem 2rem;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 1.4rem;
+    }
+    main {
+      padding: 1rem 2rem 2rem;
+      max-width: 1000px;
+      margin: 0 auto;
+      background: white;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+    }
+    h2 {
+      margin-top: 0;
+    }
+    .section {
+      margin-bottom: 1.5rem;
+      padding-bottom: 1rem;
+      border-bottom: 1px solid #ddd;
+    }
+    .section:last-of-type {
+      border-bottom: none;
+    }
+    .file-input {
+      margin-top: 0.5rem;
+    }
+    .help {
+      font-size: 0.9rem;
+      color: #555;
+      background: #f9f9f9;
+      padding: 0.8rem;
+      border-radius: 4px;
+      border: 1px dashed #ccc;
+      margin-top: 0.5rem;
+      white-space: pre-line;
+    }
+    .status {
+      margin-top: 0.5rem;
+      font-size: 0.9rem;
+      color: #333;
+    }
+    .questions {
+      margin-top: 1rem;
+    }
+    .question {
+      margin-bottom: 1rem;
+      padding: 0.8rem 1rem;
+      border-radius: 4px;
+      border: 1px solid #ddd;
+      background: #fafafa;
+    }
+    .question h3 {
+      margin: 0 0 0.5rem;
+      font-size: 1rem;
+    }
+    .options label {
+      display: block;
+      margin-bottom: 0.25rem;
+      cursor: pointer;
+    }
+    .options input {
+      margin-right: 0.3rem;
+    }
+    .actions {
+      margin-top: 1.5rem;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      align-items: center;
+    }
+    button {
+      padding: 0.5rem 1rem;
+      border: none;
+      background: #283593;
+      color: white;
+      cursor: pointer;
+      border-radius: 4px;
+      font-size: 0.95rem;
+    }
+    button:hover {
+      background: #1a2669;
+    }
+    .result {
+      margin-top: 1rem;
+      padding: 0.8rem 1rem;
+      border-radius: 4px;
+      font-weight: bold;
+      display: none;
+    }
+    .result.ok {
+      background: #e8f5e9;
+      color: #2e7d32;
+      border: 1px solid #2e7d32;
+    }
+    .result.ko {
+      background: #ffebee;
+      color: #c62828;
+      border: 1px solid #c62828;
+    }
+    .question.correct {
+      border-color: #2e7d32;
+    }
+    .question.incorrect {
+      border-color: #c62828;
+    }
+    .question.unanswered {
+      border-style: dashed;
+    }
+    .badge {
+      display: inline-block;
+      font-size: 0.75rem;
+      padding: 0.1rem 0.5rem;
+      border-radius: 999px;
+      background: #eee;
+      margin-left: 0.3rem;
+      color: #555;
+    }
+    .mode-toggle {
+      font-size: 0.9rem;
+      display: flex;
+      align-items: center;
+      gap: 0.4rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Pruebas tipo test (máx. 50 preguntas – 4 opciones)</h1>
+  </header>
+
+  <main>
+    <section class="section">
+      <h2>Cargar preguntas desde archivo .txt</h2>
+      <p>
+        Selecciona un archivo <code>.txt</code> con tus preguntas.  
+        Cada prueba puede tener hasta <strong>50 preguntas</strong>, con <strong>4 opciones</strong> y una sola respuesta correcta.
+      </p>
+      <input type="file" id="fileInput" accept=".txt" class="file-input" />
+      <div class="status" id="statusBox"></div>
+      <div class="help">
+Formato esperado (bloques separados por una línea en blanco):
+
+Pregunta 1: ¿Cuál es la capital de Francia?
+Opción A: Madrid
+Opción B: París
+Opción C: Roma
+Opción D: Berlín
+RESPUESTA: B
+
+Pregunta 2: 2 + 2 = ?
+Opción A: 3
+Opción B: 4
+Opción C: 5
+Opción D: 22
+RESPUESTA: B
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>Test generado</h2>
+      <p id="testInfo">No hay preguntas cargadas todavía.</p>
+
+      <div class="mode-toggle">
+        <input type="checkbox" id="formMode" />
+        <label for="formMode">
+          Modo formulario (no mostrar qué preguntas están bien o mal, solo la puntuación)
+        </label>
+      </div>
+      <p class="help">
+Sistema de puntuación:
+- Respuesta correcta: <strong>+1</strong>
+- Respuesta incorrecta: <strong>−0,3</strong>
+- Sin responder: <strong>0</strong>
+      </p>
+
+      <div class="questions" id="questionsContainer"></div>
+
+      <div class="actions">
+        <button id="btnCheck" disabled>Corregir test</button>
+        <button id="btnClear" disabled>Borrar respuestas</button>
+      </div>
+
+      <div id="resultBox" class="result"></div>
+    </section>
+  </main>
+
+  <script>
+    // --- Config puntuación ---
+    const POINTS_CORRECT = 1;
+    const POINTS_INCORRECT = -0.3;
+
+    // --- Estado global ---
+    let currentQuestions = [];
+
+    const fileInput = document.getElementById("fileInput");
+    const statusBox = document.getElementById("statusBox");
+    const questionsContainer = document.getElementById("questionsContainer");
+    const testInfo = document.getElementById("testInfo");
+    const btnCheck = document.getElementById("btnCheck");
+    const btnClear = document.getElementById("btnClear");
+    const resultBox = document.getElementById("resultBox");
+    const formMode = document.getElementById("formMode");
+
+    fileInput.addEventListener("change", handleFileSelect);
+    btnCheck.addEventListener("click", checkTest);
+    btnClear.addEventListener("click", clearAnswers);
+
+    function handleFileSelect(event) {
+      const file = event.target.files[0];
+      if (!file) return;
+
+      const reader = new FileReader();
+      reader.onload = (e) => {
+        const content = e.target.result;
+        try {
+          const questions = parseTxtToQuestions(content);
+          if (questions.length === 0) {
+            statusBox.textContent = "No se han encontrado preguntas válidas en el archivo.";
+            statusBox.style.color = "red";
+            currentQuestions = [];
+            renderQuestions();
+            return;
+          }
+          currentQuestions = questions.slice(0, 50); // máximo 50 preguntas
+          renderQuestions();
+          statusBox.textContent = `Archivo cargado correctamente. Preguntas cargadas: ${currentQuestions.length}.`;
+          statusBox.style.color = "green";
+        } catch (err) {
+          console.error(err);
+          statusBox.textContent = "Error al procesar el archivo: " + err.message;
+          statusBox.style.color = "red";
+        }
+      };
+      reader.readAsText(file, "UTF-8");
+    }
+
+    // Convierte el contenido del TXT en una lista de preguntas
+    function parseTxtToQuestions(text) {
+      const blocks = text
+        .split(/\r?\n\s*\r?\n/) // separar por líneas en blanco
+        .map(b => b.trim())
+        .filter(b => b.length > 0);
+
+      const questions = [];
+
+      blocks.forEach((block) => {
+        const lines = block
+          .split(/\r?\n/)
+          .map(l => l.trim())
+          .filter(l => l.length > 0);
+
+        // Esperamos al menos 6 líneas: pregunta + 4 opciones + RESPUESTA
+        if (lines.length < 6) return;
+
+        const questionText = lines[0];
+        const optionLines = lines.slice(1, 5);
+        const answerLine = lines.slice(5).find(l =>
+          l.toUpperCase().startsWith("RESPUESTA:")
+        );
+
+        if (!answerLine) return;
+
+        const answerMatch = answerLine.toUpperCase().match(/RESPUESTA:\s*([ABCD])/);
+        if (!answerMatch) return;
+
+        const letter = answerMatch[1];
+        const letterToIndex = { A: 0, B: 1, C: 2, D: 3 };
+        const correctIndex = letterToIndex[letter];
+
+        const options = optionLines.map((line) => {
+          // Opcional: dejar solo el texto después de "Opción X:" si existe
+          const reg = /^O[Pp]ci[oó]n\s+[ABCD]\s*:\s*(.*)$/;
+          const m = line.match(reg);
+          return m && m[1] ? m[1].trim() : line;
+        });
+
+        // Validar que tenemos 4 opciones
+        if (options.length !== 4) return;
+
+        questions.push({
+          text: questionText,
+          options,
+          correctIndex
+        });
+      });
+
+      return questions;
+    }
+
+    function renderQuestions() {
+      questionsContainer.innerHTML = "";
+      resultBox.style.display = "none";
+      resultBox.textContent = "";
+
+      if (currentQuestions.length === 0) {
+        testInfo.textContent = "No hay preguntas cargadas todavía.";
+        btnCheck.disabled = true;
+        btnClear.disabled = true;
+        return;
+      }
+
+      testInfo.textContent = `Preguntas en esta prueba: ${currentQuestions.length} (máximo 50).`;
+
+      currentQuestions.forEach((q, index) => {
+        const qDiv = document.createElement("div");
+        qDiv.className = "question";
+        qDiv.dataset.index = index;
+
+        const title = document.createElement("h3");
+        title.textContent = `${index + 1}. ${q.text}`;
+        qDiv.appendChild(title);
+
+        const optsDiv = document.createElement("div");
+        optsDiv.className = "options";
+
+        q.options.forEach((optText, optIndex) => {
+          const label = document.createElement("label");
+          const input = document.createElement("input");
+          input.type = "radio";
+          input.name = "q" + index;
+          input.value = optIndex;
+          label.appendChild(input);
+          label.appendChild(
+            document.createTextNode(String.fromCharCode(65 + optIndex) + ") " + optText)
+          );
+          optsDiv.appendChild(label);
+        });
+
+        qDiv.appendChild(optsDiv);
+        questionsContainer.appendChild(qDiv);
+      });
+
+      btnCheck.disabled = false;
+      btnClear.disabled = false;
+    }
+
+    function checkTest() {
+      if (currentQuestions.length === 0) return;
+
+      let correctCount = 0;
+      let unansweredCount = 0;
+
+      // Limpiar clases antiguas
+      document.querySelectorAll(".question").forEach(qDiv => {
+        qDiv.classList.remove("correct", "incorrect", "unanswered");
+      });
+
+      currentQuestions.forEach((q, index) => {
+        const qDiv = document.querySelector(`.question[data-index="${index}"]`);
+        const selected = document.querySelector(`input[name="q${index}"]:checked`);
+
+        if (!selected) {
+          unansweredCount++;
+          if (!formMode.checked) {
+            qDiv.classList.add("unanswered");
+          }
+          return;
+        }
+
+        const value = parseInt(selected.value, 10);
+        if (value === q.correctIndex) {
+          correctCount++;
+          if (!formMode.checked) {
+            qDiv.classList.add("correct");
+          }
+        } else {
+          if (!formMode.checked) {
+            qDiv.classList.add("incorrect");
+          }
+        }
+      });
+
+      const total = currentQuestions.length;
+      const incorrectCount = total - correctCount - unansweredCount;
+
+      // Puntuación: 1 por correcta, -0.3 por incorrecta
+      let score = correctCount * POINTS_CORRECT + incorrectCount * POINTS_INCORRECT;
+
+      // Redondear a 2 decimales y mostrar con coma
+      const scoreStr = score.toFixed(2).replace(".", ",");
+      const maxScoreStr = total.toFixed(2).replace(".", ",");
+
+      resultBox.style.display = "block";
+
+      if (formMode.checked) {
+        // Modo formulario: no mostrar detalle de correctas/incorrectas por pregunta
+        resultBox.className = "result " + (score >= (total * 0.5) ? "ok" : "ko");
+        resultBox.innerHTML =
+          `Puntuación: <strong>${scoreStr} / ${maxScoreStr}</strong><br>` +
+          `<span class="badge">Correctas: ${correctCount}</span>` +
+          `<span class="badge">Incorrectas: ${incorrectCount}</span>` +
+          `<span class="badge">Sin responder: ${unansweredCount}</span>`;
+      } else {
+        // Modo normal: marcar preguntas y mostrar más detalle
+        const percent = Math.round((correctCount / total) * 100);
+        resultBox.className = "result " + (percent >= 50 ? "ok" : "ko");
+        resultBox.innerHTML =
+          `Resultado: <strong>${correctCount} / ${total}</strong> (${percent}%) ` +
+          `<span class="badge">Puntuación: ${scoreStr} / ${maxScoreStr}</span>` +
+          `<span class="badge">Incorrectas: ${incorrectCount}</span>` +
+          `<span class="badge">Sin responder: ${unansweredCount}</span>`;
+      }
+    }
+
+    function clearAnswers() {
+      document
+        .querySelectorAll('input[type="radio"]:checked')
+        .forEach(input => (input.checked = false));
+
+      document.querySelectorAll(".question").forEach(qDiv => {
+        qDiv.classList.remove("correct", "incorrect", "unanswered");
+      });
+
+      resultBox.style.display = "none";
+      resultBox.textContent = "";
+    }
+  </script>
+</body>
+</html>
